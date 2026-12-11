@@ -3,7 +3,7 @@
 
 A containerized ETL pipeline that reads Palmer Penguins measurements from a CSV, removes duplicate rows and rows with a missing body mass, converts body mass from grams to kilograms, and saves the cleaned data to a CSV file.
 
-![Architecture diagram](assets/architecture.png)
+![Architecture diagram](assets/Penguins_ETL_Pipeline_Architecture.png)
 
 ## Data source
 
