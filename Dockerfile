@@ -9,4 +9,4 @@ COPY penguins.py conftest.py ./
 COPY data/ data/
 COPY tests/ tests/
 
-CMD ["python", "penguins.py"]x
+CMD ["python", "penguins.py"]
