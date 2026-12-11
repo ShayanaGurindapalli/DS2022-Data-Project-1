@@ -28,7 +28,7 @@ None required.
 
 ## Output
 
-Results are saved to `output/penguins_results.csv` on your computer (the `output/` folder is mounted into the container). Example of the expected result:
+Results are saved to `output/penguins_cleaned.csv` on your computer (the `output/` folder is mounted into the container). Example of the expected result:
 
 ```
 species,island,bill_length_mm,bill_depth_mm,flipper_length_mm,body_mass_g,sex,year,body_mass_kg
